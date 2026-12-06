@@ -1,5 +1,7 @@
 # React Fundamentals ⚛️
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="React Fundamentals banner"/></p>
+
 > My React learning journey: JSX, components, props, state, hooks and rendering lists, applied in a small project-card portfolio page.
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
